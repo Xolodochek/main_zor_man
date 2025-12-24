@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Довідник команд NVDA</title>
+   <link rel="stylesheet" href="./Css/Style_dodatok_site.css" />
+   <link rel="stylesheet" href="./Css/Format_do_ysego.css" />
+</head>
+<body>
+
+<header>
+   <a href="file:///C:/Users/User/Desktop/MAN/Index_copy.html" target="_blank" class="split-link right-half">
+            <span>Home/На головну</span>
+        </a>Довідник зі списком команд NVDA (версія 2017.1)
+</header>
+
+<div class="container">
+
+    <div class="platform-section">
+        <h2>1. Основні клавіатурні команди</h2>
+        <div class="device-group">
+            <div class="device-card">
+                <h3>Загальне керування</h3>
+                <ul>
+                    <li><strong>NVDA+n:</strong> Відкрити меню NVDA</li>
+                    <li><strong>NVDA+q:</strong> Вийти з NVDA</li>
+                    <li><strong>NVDA+s:</strong> Циклічне перемикання режимів мовлення</li>
+                    <li><strong>NVDA+1:</strong> Довідка з вводу (озвучує клавіші)</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <div class="platform-section">
+        <h2>2. Навігація за допомогою NVDA</h2>
+        <div class="device-group">
+            <div class="device-card">
+                <h3>Переміщення фокуса</h3>
+                <ul>
+                    <li><strong>NVDA+Tab:</strong> Озвучити поточний фокус</li>
+                    <li><strong>NVDA+t:</strong> Озвучити заголовок вікна</li>
+                    <li><strong>NVDA+b:</strong> Озвучити весь текст активного вікна</li>
+                    <li><strong>NVDA+Up Arrow:</strong> Прочитати поточний рядок</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <div class="platform-section">
+        <h2>3. Робота у таблицях</h2>
+        <div class="device-group">
+            <div class="device-card">
+                <h3>Пересування по клітинках</h3>
+                <ul>
+                    <li><strong>Ctrl+Alt+Стрілки:</strong> Навігація вліво/вправо/вгору/вниз</li>
+                    <li><strong>NVDA+Shift+T:</strong> Озвучити розміри таблиці</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <div class="platform-section">
+        <h2>4. Режим огляду та 5. Навігація літерами</h2>
+        <div class="device-group">
+            <div class="device-card">
+                <h3>Швидкі клавіші (однолітерні)</h3>
+                <ul>
+                    <li><strong>h:</strong> Перехід до наступного заголовка</li>
+                    <li><strong>k:</strong> Наступне посилання</li>
+                    <li><strong>t:</strong> Наступна таблиця</li>
+                    <li><strong>f:</strong> Наступне поле форми</li>
+                    <li><strong>NVDA+Space:</strong> Перемикання між режимом фокусу та огляду</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <div class="platform-section">
+        <h2>6. Налаштування клавіатури</h2>
+        <div class="device-group">
+            <div class="device-card">
+                <h3>Гарячі клавіші налаштувань</h3>
+                <ul>
+                    <li><strong>NVDA+Control+k:</strong> Відкрити налаштування клавіатури</li>
+                    <li><strong>NVDA+Control+g:</strong> Загальні налаштування</li>
+                    <li><strong>NVDA+Control+s:</strong> Вибір синтезатора мовлення</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+</div>
+
+</body>
+</html>
